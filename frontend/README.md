@@ -1,50 +1,35 @@
-# Welcome to your Expo app 👋
+📌 Edugram – Hybrid Offline-Online Learning Platform
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Edugram is a mobile-based learning platform designed specifically for rural and low-connectivity environments, enabling students to access educational content anytime, even without internet access. It combines offline-first architecture with teacher-driven content and interactive quizzes to create a structured and accessible learning experience.
 
-## Get started
+🚀 Features
+📚 Class-wise & Subject-wise Navigation
+Organized learning flow (Class → Subject → Topics)
+📴 Offline-First Functionality
+Access content without continuous internet
+👩‍🏫 Teacher-Driven Content System
+Teachers can add and manage study material
+📝 Quiz & Evaluation System
+Topic-based quizzes with instant feedback
+📊 Lightweight & Fast
+Optimized for low-end devices
+🔐 Role-Based Access
+Separate flows for students and teachers
+🛠️ Tech Stack
+Frontend: React Native (Expo)
+Navigation: Expo Router
+Database: SQLite (Offline Storage)
+Language: JavaScript / TypeScript
+📱 How It Works
+Teacher uploads content (subjects, topics, quizzes)
+Data is stored locally using SQLite
+Students select class → subject → topic
+Students study content offline
+Quizzes are attempted and evaluated instantly
+🎯 Problem It Solves
+Lack of internet access in rural areas
+Unstructured learning resources
+Limited access to quality educational content
+No consistent evaluation system
 
-1. Install dependencies
-
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Edugram bridges this gap by providing a simple, structured, and offline-capable learning platform.
